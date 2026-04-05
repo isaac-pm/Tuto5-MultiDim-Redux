@@ -1,0 +1,37 @@
+.hierarchical-wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.hierarchical-nav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.5rem 0;
+}
+
+.hierarchical-nav label {
+    font-weight: bold;
+}
+
+.hierarchical-nav select {
+    width: auto;
+    margin: 0;
+}
+
+.hierarchical-description {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 0.5rem 0 1rem;
+    line-height: 1.5;
+    padding: 0.5rem;
+    background: #f8f9fa;
+    border-radius: 4px;
+    border-left: 3px solid #666;
+}
+
+.hierarchicalDivContainer {
+    flex: 1;
+    min-height: 0;
+}
